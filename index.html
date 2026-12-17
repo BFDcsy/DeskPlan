@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<title>桌面计划</title><link rel="stylesheet" href="style.css">
+<body><header>
+<b id="brand">桌面计划</b><nav><button data-mode="day">日</button><button data-mode="week">周</button><button data-mode="month">月</button></nav>
+<span class="grow"></span>
+<button hidden id="pending" title="往日未完成事项"></button><button id="small" title="收起一级">↙</button><button id="large" title="展开一级">↗</button>
+<button id="settings" title="设置">⚙</button><button id="hide" title="隐藏到托盘">−</button><button id="quit" title="退出">×</button></header>
+<main><aside><div class="line"><button id="fold">长期任务</button><span class="grow"></span><button id="projectSort" class="sort" title="切换长期任务排序"></button><button id="archive">归档</button><button id="project" title="新建长期任务">＋</button></div><div id="projects"></div></aside>
+<div id="split" tabindex="0" role="separator" aria-orientation="horizontal" aria-label="调整长期任务高度" title="上下拖动调整高度，双击恢复自动布局"></div>
+<section><div class="line"><button id="prev">‹</button><strong id="period"></strong><button id="next">›</button><span class="grow"></span><button id="itemSort" class="sort" title="切换日程排序"></button><button id="today">今天</button><button id="add">＋ 日程</button></div>
+<div id="grid"></div></section></main>
+<dialog><form></form></dialog><output hidden></output>
+<script src="recovery.js"></script><script src="timeline.js"></script><script src="app.js"></script></body></html>
